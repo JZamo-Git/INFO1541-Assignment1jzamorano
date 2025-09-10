@@ -70,6 +70,7 @@ public final class HourlyEmployee extends Employee {
      * @return a double for the weekly pay
      */
     @Override
+    @WeeklyPayCalculator
     public double calculateWeeklyPay()
     {
         double pay = wage * hoursWorked;
