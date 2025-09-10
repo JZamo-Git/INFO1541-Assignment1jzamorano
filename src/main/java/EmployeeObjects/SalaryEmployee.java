@@ -34,6 +34,7 @@ public final class SalaryEmployee extends Employee {
      * @return double for the weekly pay
      */
     @Override
+    @WeeklyPayCalculator
     public double calculateWeeklyPay()
     {
         double pay = (double)Math.round(salary/52*100)/100;
