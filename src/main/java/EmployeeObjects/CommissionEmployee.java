@@ -70,6 +70,7 @@ public final class CommissionEmployee extends Employee {
      * @return a double for the pay
      */
     @Override
+    @WeeklyPayCalculator
     public double calculateWeeklyPay()
     {
         return rate * sales;
