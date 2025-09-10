@@ -11,7 +11,7 @@ import EmployeeBlueprints.EmployeeType;
  */
 @EmployeesType(type = "Salary")
 public final class SalaryEmployee extends Employee {
-    
+    @PayRate(type = "Salary")
     private double salary;
 
     /**
