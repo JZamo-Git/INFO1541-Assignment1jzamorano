@@ -12,4 +12,14 @@ public class CommisionEmployeeTest {
         emp.increaseSales(-4);
         assertEquals(4, emp.getSales());
     }
+    @Test
+    void testHolidayBonus(){
+        assertEquals(0, emp.holidayBonus());
+    }
+    @Test
+    void testAnnualRaise(){
+        emp.annualRaise();
+        emp.annualRaise();
+        assertEquals(.0305, emp.getRate());
+    }
 }
