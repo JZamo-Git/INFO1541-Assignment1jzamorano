@@ -12,6 +12,7 @@ import EmployeeBlueprints.EmployeeType;
 public final class CommissionEmployee extends Employee {
     
     private double sales;
+    @PayRate(type = "Commission")
     private double rate;
 
     /**
