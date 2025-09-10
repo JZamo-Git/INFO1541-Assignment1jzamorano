@@ -9,6 +9,7 @@ import EmployeeBlueprints.EmployeeType;
  * @author lhartman2
  * @version 1.0.1
  */
+@EmployeesType(type = "Salary")
 public final class SalaryEmployee extends Employee {
     
     private double salary;
