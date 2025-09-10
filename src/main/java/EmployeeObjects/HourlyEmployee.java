@@ -10,6 +10,7 @@ import EmployeeBlueprints.EmployeeType;
  */
 @EmployeesType(type = "Hourly")
 public final class HourlyEmployee extends Employee {
+    @PayRate(type = "Hourly")
     private double wage;
     private double hoursWorked;
 
