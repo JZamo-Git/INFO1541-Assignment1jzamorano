@@ -8,7 +8,7 @@ import EmployeeBlueprints.EmployeeType;
  * @author lhartman2
  * @version 1.0.1
  */
-
+@EmployeesType(type = "Hourly")
 public final class HourlyEmployee extends Employee {
     private double wage;
     private double hoursWorked;
